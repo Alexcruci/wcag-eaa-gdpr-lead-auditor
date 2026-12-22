@@ -8,23 +8,31 @@
       "type": "array",
       "description": "List of business domains or URLs to audit for WCAG 2.2/EAA accessibility & GDPR compliance gaps and enrich with outreach contacts.",
       "editor": "stringList",
-      "default": ["https://alexcruci.github.io/agentforge/"],
-      "prefill": ["https://alexcruci.github.io/agentforge/"]
+      "default": [
+        "https://alexcruci.github.io/agentforge/"
+      ],
+      "prefill": [
+        "https://alexcruci.github.io/agentforge/"
+      ]
     },
     "concurrency": {
       "title": "Max Concurrency",
       "type": "integer",
       "default": 5,
       "minimum": 1,
-      "maximum": 20
+      "maximum": 20,
+      "description": "Number of websites processed in parallel (1-20)."
     },
     "timeoutSecs": {
       "title": "Request Timeout (seconds)",
       "type": "integer",
       "default": 10,
       "minimum": 3,
-      "maximum": 30
+      "maximum": 30,
+      "description": "Per-HTTP-request timeout in seconds (3-30)."
     }
   },
-  "required": ["urls"]
+  "required": [
+    "urls"
+  ]
 }
