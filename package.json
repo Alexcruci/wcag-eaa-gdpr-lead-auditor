@@ -1,0 +1,15 @@
+{
+  "name": "wcag-eaa-gdpr-lead-auditor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bulk WCAG 2.2, EAA & GDPR compliance lead auditor + contact enricher for agencies, Clay, n8n, and Make.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test:local": "node src/main.js --local https://alexcruci.github.io/agentforge/"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  }
+}

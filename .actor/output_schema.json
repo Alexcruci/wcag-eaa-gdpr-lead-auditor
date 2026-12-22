@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "WCAG 2.2, EAA & GDPR Compliance Audit Leads",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Compliance Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

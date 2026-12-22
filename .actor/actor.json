@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "wcag-eaa-gdpr-lead-auditor",
+  "title": "WCAG 2.2, EAA & GDPR Compliance Lead Auditor",
+  "description": "Fast HTTP/Cheerio B2B lead auditor that scans websites in bulk for WCAG 2.2/EAA accessibility violations, GDPR tracking pixels without Cookie CMPs, extracts outreach emails/phones/socials, and generates a ready-to-use sales pitchSummary + 0-100 Compliance Risk Score.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile"
+}
