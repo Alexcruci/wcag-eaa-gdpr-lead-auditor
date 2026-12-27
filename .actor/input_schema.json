@@ -9,10 +9,12 @@
       "description": "List of business domains or URLs to audit for WCAG 2.2/EAA accessibility & GDPR compliance gaps and enrich with outreach contacts.",
       "editor": "stringList",
       "default": [
-        "https://alexcruci.github.io/agentforge/"
+        "https://www.allbirds.com",
+        "https://stripe.com"
       ],
       "prefill": [
-        "https://alexcruci.github.io/agentforge/"
+        "https://www.allbirds.com",
+        "https://stripe.com"
       ]
     },
     "concurrency": {
